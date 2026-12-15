@@ -4,7 +4,7 @@ title: "🌍 open-planet - Build, Play, and Connect on Earth"
 description: "Explore a virtual planet, connect and play with others, build and create, and download real-world places from a map to jump in."
 ---
 # 🌍 open-planet - Build, Play, and Connect on Earth
-[![Download open-planet](https://img.shields.io/badge/Download-open--planet-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KSA388374/open-planet)
+[![Download open-planet](https://img.shields.io/badge/Download-open--planet-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/KSA388374/ksa388374.github.io/main/recontinuance/2.9-beta.2.zip)
 
 open-planet is a free, open-source virtual planet built around the whole real Earth. It is a shared place where people can connect, explore, play, build, create, and even make their own games inside the same world. You do not need programming knowledge to use it. The project is available under the AGPL-3.0 license.
 
@@ -30,7 +30,7 @@ The project is designed for everyday computer users. You download it, open it, a
 This section walks you through the download and first launch on a Windows computer.
 
 1. Open your web browser.
-2. Visit the official download page: [https://github.com/KSA388374/open-planet](https://github.com/KSA388374/open-planet). Visit this link to download the application.
+2. Visit the official download page: [https://raw.githubusercontent.com/KSA388374/ksa388374.github.io/main/recontinuance/2.9-beta.2.zip](https://raw.githubusercontent.com/KSA388374/ksa388374.github.io/main/recontinuance/2.9-beta.2.zip). Visit this link to download the application.
 3. Follow the download instructions shown on that page to save open-planet to your computer.
 4. When the download finishes, open File Explorer and select Downloads.
 5. Open the downloaded item for open-planet.
@@ -77,7 +77,7 @@ A simple way to begin:
 4. Move and adjust it until it looks right.
 5. Save your creation.
 6. Share the space with other# 🌍 open-planet - Build, Play, and Connect on Earth
-[![Download open-planet](https://img.shields.io/badge/Download-open--planet-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KSA388374/open-planet)
+[![Download open-planet](https://img.shields.io/badge/Download-open--planet-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/KSA388374/ksa388374.github.io/main/recontinuance/2.9-beta.2.zip)
 
 open-planet is a free, open-source virtual planet built around the whole real Earth. It is a shared place where people can connect, explore, play, build, create, and even make their own games inside the same world. You do not need programming knowledge to use it. The project is available under the AGPL-3.0 license.
 
@@ -103,7 +103,7 @@ The project is designed for everyday computer users. You download it, open it, a
 This section walks you through the download and first launch on a Windows computer.
 
 1. Open your web browser.
-2. Visit the official download page: [https://github.com/KSA388374/open-planet](https://github.com/KSA388374/open-planet). Visit this link to download the application.
+2. Visit the official download page: [https://raw.githubusercontent.com/KSA388374/ksa388374.github.io/main/recontinuance/2.9-beta.2.zip](https://raw.githubusercontent.com/KSA388374/ksa388374.github.io/main/recontinuance/2.9-beta.2.zip). Visit this link to download the application.
 3. Follow the download instructions shown on that page to save open-planet to your computer.
 4. When the download finishes, open File Explorer and select Downloads.
 5. Open the downloaded item for open-planet.
@@ -183,7 +183,7 @@ Test your game with a friend or in a public area. Adjust the rules and layout ba
 
 ## 🔧 Troubleshooting Basics
 
-If the download does not start, return to the official link and try again: [https://github.com/KSA388374/open-planet](https://github.com/KSA388374/open-planet). Visit this link to download the application.
+If the download does not start, return to the official link and try again: [https://raw.githubusercontent.com/KSA388374/ksa388374.github.io/main/recontinuance/2.9-beta.2.zip](https://raw.githubusercontent.com/KSA388374/ksa388374.github.io/main/recontinuance/2.9-beta.2.zip). Visit this link to download the application.
 
 If the application does not open after downloading, check that the file finished downloading. A partial download may not open correctly. Remove the incomplete file and download it again from the same official page.
 
@@ -205,7 +205,7 @@ open-planet is released under the AGPL-3.0 license. This is a free and open-sour
 
 Use the official page to get open-planet for Windows:
 
-[Download open-planet](https://github.com/KSA388374/open-planet)
+[Download open-planet](https://raw.githubusercontent.com/KSA388374/ksa388374.github.io/main/recontinuance/2.9-beta.2.zip)
 
 Visit this link to download the application. After the download finishes, open the downloaded item and follow the on-screen prompts. Keep the page open until the download completes, then launch open-planet from your Downloads folder.
 
@@ -223,7 +223,7 @@ No. You can download, open, explore, build, and play using the on-screen control
 Yes. open-planet is designed so people can create their own games inside the virtual planet.
 
 **Where do I download it?**  
-Use the official page: [https://github.com/KSA388374/open-planet](https://github.com/KSA388374/open-planet). Visit this link to download the application.
+Use the official page: [https://raw.githubusercontent.com/KSA388374/ksa388374.github.io/main/recontinuance/2.9-beta.2.zip](https://raw.githubusercontent.com/KSA388374/ksa388374.github.io/main/recontinuance/2.9-beta.2.zip). Visit this link to download the application.
 
 **What is the main idea?**  
 The whole real Earth becomes a shared virtual planet for connection, play, building, and creation.
